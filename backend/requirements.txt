@@ -1,0 +1,7 @@
+Django==5.2.*
+djangorestframework
+psycopg[binary]
+drf-spectacular
+django-filter
+djoser
+djangorestframework-simplejwt

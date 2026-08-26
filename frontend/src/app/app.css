@@ -1,0 +1,62 @@
+html {
+  direction: rtl;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-width: 320px;
+  min-height: 100dvh;
+
+  overflow-x: hidden;
+
+  font-family:
+    "Vazirmatn Variable",
+    sans-serif;
+
+  -webkit-tap-highlight-color:
+    transparent;
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@media (max-width: 640px) {
+  /*
+   * جلوگیری از Zoom خودکار Safari/iPhone
+   * هنگام فوکوس روی input
+   */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  /*
+   * لمس راحت‌تر روی موبایل
+   */
+  button {
+    min-height: 42px;
+  }
+}
